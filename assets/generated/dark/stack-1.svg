@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 130" width="400" height="130" role="img" aria-labelledby="t d"><title id="t">Frontend engineering</title><desc id="d">React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML &amp; CSS</desc><defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1B2030" stroke-width="1"/></pattern><linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8AA4FF"/><stop offset="1" stop-color="#4FD8B5"/></linearGradient><radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8AA4FF" stop-opacity=".22"/><stop offset="1" stop-color="#8AA4FF" stop-opacity="0"/></radialGradient></defs><style>
+.f{font-family:Ubuntu, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif}.m{font-family:'Ubuntu Mono', ui-monospace, SFMono-Regular, Menlo, monospace}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes flow{to{stroke-dashoffset:-1}}
+@keyframes cell{from{opacity:0}}
+@keyframes sweep{from{transform:translateX(-120px);opacity:0}25%{opacity:.07}to{transform:translateX(880px);opacity:0}}
+@keyframes grow{from{transform:scaleY(0)}}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) backwards}
+.fade{animation:fade 1s ease backwards}
+.draw{stroke-dasharray:1;animation:draw 1.8s ease-out backwards}
+.flow{stroke-dasharray:.04 .06;animation:flow 6s linear 3}
+.cell{animation:cell .5s ease backwards}
+.sweep{animation:sweep 3.6s ease-in-out .6s 1 both}
+.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .9s cubic-bezier(.2,.7,.2,1) backwards}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect x=".5" y=".5" width="399" height="129" rx="14" fill="#0B0D12" stroke="#262C39"/><g class="rise"><circle cx="22" cy="26" r="3.5" fill="url(#ac)"/><text x="34" y="31" font-size="16.2" font-weight="500" fill="#E8EAF0" text-anchor="start" class="f" >Frontend engineering</text><rect x="16" y="46" width="56" height="26" rx="13" fill="#161A23" stroke="#262C39"/><text x="25" y="64" font-size="13.7" font-weight="400" fill="#E8EAF0" text-anchor="start" class="f" >React</text><rect x="78.36000000000001" y="46" width="72" height="26" rx="13" fill="#161A23" stroke="#262C39"/><text x="87.36000000000001" y="64" font-size="13.7" font-weight="400" fill="#E8EAF0" text-anchor="start" class="f" >Next.js</text><rect x="156.06400000000002" y="46" width="95" height="26" rx="13" fill="#161A23" stroke="#262C39"/><text x="165.06400000000002" y="64" font-size="13.7" font-weight="400" fill="#E8EAF0" text-anchor="start" class="f" >TypeScript</text><rect x="256.78400000000005" y="46" width="95" height="26" rx="13" fill="#161A23" stroke="#262C39"/><text x="265.78400000000005" y="64" font-size="13.7" font-weight="400" fill="#E8EAF0" text-anchor="start" class="f" >JavaScript</text><rect x="16" y="80" width="110" height="26" rx="13" fill="#161A23" stroke="#262C39"/><text x="25" y="98" font-size="13.7" font-weight="400" fill="#E8EAF0" text-anchor="start" class="f" >Tailwind CSS</text><rect x="132.064" y="80" width="95" height="26" rx="13" fill="#161A23" stroke="#262C39"/><text x="141.064" y="98" font-size="13.7" font-weight="400" fill="#E8EAF0" text-anchor="start" class="f" >HTML &amp; CSS</text></g></svg>

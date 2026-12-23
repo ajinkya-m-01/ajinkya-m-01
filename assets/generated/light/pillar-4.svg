@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 132" width="400" height="132" role="img" aria-labelledby="t d"><title id="t">04 Scale</title><desc id="d">Cloud infrastructure, reliable deployment, maintainable systems.</desc><defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#E6E9F1" stroke-width="1"/></pattern><linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3452D1"/><stop offset="1" stop-color="#0B8A72"/></linearGradient><radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3452D1" stop-opacity=".22"/><stop offset="1" stop-color="#3452D1" stop-opacity="0"/></radialGradient></defs><style>
+.f{font-family:Ubuntu, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif}.m{font-family:'Ubuntu Mono', ui-monospace, SFMono-Regular, Menlo, monospace}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes flow{to{stroke-dashoffset:-1}}
+@keyframes cell{from{opacity:0}}
+@keyframes sweep{from{transform:translateX(-120px);opacity:0}25%{opacity:.07}to{transform:translateX(880px);opacity:0}}
+@keyframes grow{from{transform:scaleY(0)}}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) backwards}
+.fade{animation:fade 1s ease backwards}
+.draw{stroke-dasharray:1;animation:draw 1.8s ease-out backwards}
+.flow{stroke-dasharray:.04 .06;animation:flow 6s linear 3}
+.cell{animation:cell .5s ease backwards}
+.sweep{animation:sweep 3.6s ease-in-out .6s 1 both}
+.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .9s cubic-bezier(.2,.7,.2,1) backwards}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect x=".5" y=".5" width="399" height="131" rx="14" fill="#FFFFFF" stroke="#D5DAE5"/><g class="rise" style="animation-delay:0.30000000000000004s"><rect x="14" y="14" width="56" height="56" rx="12" fill="#F6F7FA" stroke="#D5DAE5"/><g transform="translate(26 26) scale(1.4)" fill="none" stroke="#3452D1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V14M10 20V9M16 20V12M22 20V4" transform="translate(-1 0)"/><path d="M3 21h19"/></g><text x="88" y="34" font-size="12.2" font-weight="500" fill="#3452D1" text-anchor="start" class="m" letter-spacing="1.5">04</text><text x="88" y="58" font-size="20" font-weight="500" fill="#12151C" text-anchor="start" class="f" >Scale</text><text x="88" y="80" font-size="14.2" font-weight="400" fill="#505A6E" text-anchor="start" class="f" >Cloud infrastructure, reliable</text><text x="88" y="99" font-size="14.2" font-weight="400" fill="#505A6E" text-anchor="start" class="f" >deployment, maintainable systems.</text></g></svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 164" width="400" height="164" role="img" aria-labelledby="t d"><title id="t">Security engineering</title><desc id="d">Application security, API security, Secure SDLC, AuthN / AuthZ, DevSecOps, Security automation</desc><defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#E6E9F1" stroke-width="1"/></pattern><linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3452D1"/><stop offset="1" stop-color="#0B8A72"/></linearGradient><radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3452D1" stop-opacity=".22"/><stop offset="1" stop-color="#3452D1" stop-opacity="0"/></radialGradient></defs><style>
+.f{font-family:Ubuntu, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif}.m{font-family:'Ubuntu Mono', ui-monospace, SFMono-Regular, Menlo, monospace}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes flow{to{stroke-dashoffset:-1}}
+@keyframes cell{from{opacity:0}}
+@keyframes sweep{from{transform:translateX(-120px);opacity:0}25%{opacity:.07}to{transform:translateX(880px);opacity:0}}
+@keyframes grow{from{transform:scaleY(0)}}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) backwards}
+.fade{animation:fade 1s ease backwards}
+.draw{stroke-dasharray:1;animation:draw 1.8s ease-out backwards}
+.flow{stroke-dasharray:.04 .06;animation:flow 6s linear 3}
+.cell{animation:cell .5s ease backwards}
+.sweep{animation:sweep 3.6s ease-in-out .6s 1 both}
+.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .9s cubic-bezier(.2,.7,.2,1) backwards}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect x=".5" y=".5" width="399" height="163" rx="14" fill="#FFFFFF" stroke="#D5DAE5"/><g class="rise"><circle cx="22" cy="26" r="3.5" fill="url(#ac)"/><text x="34" y="31" font-size="16.2" font-weight="500" fill="#12151C" text-anchor="start" class="f" >Security engineering</text><rect x="16" y="46" width="171" height="26" rx="13" fill="#EDEFF5" stroke="#D5DAE5"/><text x="25" y="64" font-size="13.7" font-weight="400" fill="#12151C" text-anchor="start" class="f" >Application security</text><rect x="193.44000000000003" y="46" width="110" height="26" rx="13" fill="#EDEFF5" stroke="#D5DAE5"/><text x="202.44000000000003" y="64" font-size="13.7" font-weight="400" fill="#12151C" text-anchor="start" class="f" >API security</text><rect x="16" y="80" width="102" height="26" rx="13" fill="#EDEFF5" stroke="#D5DAE5"/><text x="25" y="98" font-size="13.7" font-weight="400" fill="#12151C" text-anchor="start" class="f" >Secure SDLC</text><rect x="124.392" y="80" width="118" height="26" rx="13" fill="#EDEFF5" stroke="#D5DAE5"/><text x="133.392" y="98" font-size="13.7" font-weight="400" fill="#12151C" text-anchor="start" class="f" >AuthN / AuthZ</text><rect x="248.128" y="80" width="87" height="26" rx="13" fill="#EDEFF5" stroke="#D5DAE5"/><text x="257.128" y="98" font-size="13.7" font-weight="400" fill="#12151C" text-anchor="start" class="f" >DevSecOps</text><rect x="16" y="114" width="164" height="26" rx="13" fill="#EDEFF5" stroke="#D5DAE5"/><text x="25" y="132" font-size="13.7" font-weight="400" fill="#12151C" text-anchor="start" class="f" >Security automation</text></g></svg>

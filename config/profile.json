@@ -1,0 +1,30 @@
+{
+  "name": "Ajinkya Mehetre",
+  "full_name": "Ajinkya Gorakshanath Mehetre",
+  "username": "ajinkya-m-01",
+  "headline": "Software Developer | Cybersecurity",
+  "statement": "Building intelligent software. Engineering secure systems.",
+  "location": "India",
+  "education": "B.E. Computer Engineering",
+  "portfolio": "https://ajinkyaspace.online",
+  "linkedin": "https://www.linkedin.com/in/ajinkya-mhetre01/",
+  "excluded_repos": ["ajinkya-m-01"],
+  "pillars": [
+    {"n": "01", "title": "Build", "icon": "build", "text": "Full-stack applications, scalable architecture, modern digital products."},
+    {"n": "02", "title": "Secure", "icon": "secure", "text": "Application security, secure development, DevSecOps."},
+    {"n": "03", "title": "Automate", "icon": "automate", "text": "Agentic AI, intelligent workflows, process automation."},
+    {"n": "04", "title": "Scale", "icon": "scale", "text": "Cloud infrastructure, reliable deployment, maintainable systems."}
+  ],
+  "technologies": {
+    "Frontend engineering": ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "HTML & CSS"],
+    "Backend engineering": ["Node.js", "Express.js", "Laravel", "FastAPI", "Java", "Python", "PHP"],
+    "Data & infrastructure": ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Supabase"],
+    "Cloud & DevOps": ["Docker", "GitHub Actions", "Nginx", "Linux", "AWS", "Vercel", "Cloudflare"],
+    "AI & automation": ["Gemini API", "n8n", "AI agents", "Workflow automation", "AI integration"],
+    "Security engineering": ["Application security", "API security", "Secure SDLC", "AuthN / AuthZ", "DevSecOps", "Security automation"]
+  },
+  "security_layers": ["Application", "Identity", "API", "Infrastructure", "Security controls"],
+  "security_capabilities": ["Secure architecture", "Secure coding", "Application security", "API security", "Authentication & authorization", "Security automation", "DevSecOps", "Cloud security awareness", "Vulnerability management"],
+  "ai_stages": ["Input", "Intelligence", "Workflow", "Validation", "Output"],
+  "ai_highlights": ["AI application integration", "Intelligent workflow automation", "Agentic AI systems", "Structured data processing", "Human-in-the-loop workflows", "Reliable software integrations"]
+}

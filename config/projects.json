@@ -1,0 +1,55 @@
+[
+  {
+    "name": "TrakJobs",
+    "category": "Workforce",
+    "description": "Workforce and job management platform.",
+    "stack": [],
+    "url": "https://trakjobs.com",
+    "visual": "trak"
+  },
+  {
+    "name": "JobsLog",
+    "category": "Recruitment",
+    "description": "Recruitment and hiring management platform.",
+    "stack": [],
+    "url": "https://jobslog.com",
+    "visual": "jobs"
+  },
+  {
+    "name": "FixlyHandy",
+    "category": "Home services",
+    "description": "Handyman service platform.",
+    "stack": [],
+    "url": "https://fixlyhandy.com",
+    "visual": "fixly"
+  },
+  {
+    "name": "ShiftNPay",
+    "category": "Workforce SaaS",
+    "description": "Workforce time tracking and payroll platform.",
+    "stack": [
+      "React"
+    ],
+    "url": "https://shiftnpay.com",
+    "visual": "shift"
+  },
+  {
+    "name": "Echelon Research",
+    "category": "Corporate",
+    "description": "Research-driven firm website with a client portal.",
+    "stack": [],
+    "url": "https://echelonresearch.in",
+    "visual": "echelon"
+  },
+  {
+    "name": "Personal portfolio",
+    "category": "Portfolio",
+    "description": "Personal portfolio and works gallery.",
+    "stack": [
+      "TypeScript",
+      "React"
+    ],
+    "url": "https://ajinkyaspace.online",
+    "visual": "portfolio"
+  }
+]
